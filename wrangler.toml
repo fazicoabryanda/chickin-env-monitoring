@@ -1,0 +1,17 @@
+name = "env-monitoring-api"
+type = "service"
+main = "src/api/index.ts"
+compatibility_date = "2024-04-03"
+
+# Database D1
+[[d1_databases]]
+binding = "DB"
+database_name = "env-monitoring"
+database_id = "YOUR_DATABASE_ID"
+
+# Bindings untuk environment variables
+[env.production]
+vars = { ENVIRONMENT = "production" }
+
+[env.development]
+vars = { ENVIRONMENT = "development" }
